@@ -1,0 +1,63 @@
+{
+  "retrieved_or_loaded_utc": "2026-12-09T21:05:16.071382+00:00",
+  "requested_interval": [
+    "2019-06-01",
+    "2025-08-31"
+  ],
+  "daily_variables": [
+    "temperature_2m_max",
+    "temperature_2m_min",
+    "precipitation_sum"
+  ],
+  "hot_day_threshold_c": 32.0,
+  "entries": [
+    {
+      "city": "Davis",
+      "source": "new_download",
+      "requested_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.5449&longitude=-121.7405&start_date=2019-06-01&end_date=2025-08-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum&temperature_unit=celsius&precipitation_unit=mm&timezone=America%2FLos_Angeles&models=era5",
+      "raw_file": "data/raw/davis.json",
+      "model": "ERA5",
+      "timezone": "America/Los_Angeles"
+    },
+    {
+      "city": "Sacramento",
+      "source": "new_download",
+      "requested_url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.5816&longitude=-121.4944&start_date=2019-06-01&end_date=2025-08-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum&temperature_unit=celsius&precipitation_unit=mm&timezone=America%2FLos_Angeles&models=era5",
+      "raw_file": "data/raw/sacramento.json",
+      "model": "ERA5",
+      "timezone": "America/Los_Angeles"
+    },
+    {
+      "city": "Fresno",
+      "source": "new_download",
+      "requested_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.7378&longitude=-119.7871&start_date=2019-06-01&end_date=2025-08-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum&temperature_unit=celsius&precipitation_unit=mm&timezone=America%2FLos_Angeles&models=era5",
+      "raw_file": "data/raw/fresno.json",
+      "model": "ERA5",
+      "timezone": "America/Los_Angeles"
+    },
+    {
+      "city": "San Francisco",
+      "source": "new_download",
+      "requested_url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.7749&longitude=-122.4194&start_date=2019-06-01&end_date=2025-08-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum&temperature_unit=celsius&precipitation_unit=mm&timezone=America%2FLos_Angeles&models=era5",
+      "raw_file": "data/raw/san_francisco.json",
+      "model": "ERA5",
+      "timezone": "America/Los_Angeles"
+    },
+    {
+      "city": "Santa Cruz",
+      "source": "new_download",
+      "requested_url": "https://archive-api.open-meteo.com/v1/archive?latitude=36.9741&longitude=-122.0308&start_date=2019-06-01&end_date=2025-08-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum&temperature_unit=celsius&precipitation_unit=mm&timezone=America%2FLos_Angeles&models=era5",
+      "raw_file": "data/raw/santa_cruz.json",
+      "model": "ERA5",
+      "timezone": "America/Los_Angeles"
+    },
+    {
+      "city": "Santa Barbara",
+      "source": "new_download",
+      "requested_url": "https://archive-api.open-meteo.com/v1/archive?latitude=34.4208&longitude=-119.6982&start_date=2019-06-01&end_date=2025-08-31&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum&temperature_unit=celsius&precipitation_unit=mm&timezone=America%2FLos_Angeles&models=era5",
+      "raw_file": "data/raw/santa_barbara.json",
+      "model": "ERA5",
+      "timezone": "America/Los_Angeles"
+    }
+  ]
+}

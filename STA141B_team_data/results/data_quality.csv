@@ -1,0 +1,43 @@
+city,year,valid_days,missing_precip_days,expected_days,missing_temp_or_dates
+Davis,2019,92,0,92,0
+Davis,2020,92,0,92,0
+Davis,2021,92,0,92,0
+Davis,2022,92,0,92,0
+Davis,2023,92,0,92,0
+Davis,2024,92,0,92,0
+Davis,2025,92,0,92,0
+Fresno,2019,92,0,92,0
+Fresno,2020,92,0,92,0
+Fresno,2021,92,0,92,0
+Fresno,2022,92,0,92,0
+Fresno,2023,92,0,92,0
+Fresno,2024,92,0,92,0
+Fresno,2025,92,0,92,0
+Sacramento,2019,92,0,92,0
+Sacramento,2020,92,0,92,0
+Sacramento,2021,92,0,92,0
+Sacramento,2022,92,0,92,0
+Sacramento,2023,92,0,92,0
+Sacramento,2024,92,0,92,0
+Sacramento,2025,92,0,92,0
+San Francisco,2019,92,0,92,0
+San Francisco,2020,92,0,92,0
+San Francisco,2021,92,0,92,0
+San Francisco,2022,92,0,92,0
+San Francisco,2023,92,0,92,0
+San Francisco,2024,92,0,92,0
+San Francisco,2025,92,0,92,0
+Santa Barbara,2019,92,0,92,0
+Santa Barbara,2020,92,0,92,0
+Santa Barbara,2021,92,0,92,0
+Santa Barbara,2022,92,0,92,0
+Santa Barbara,2023,92,0,92,0
+Santa Barbara,2024,92,0,92,0
+Santa Barbara,2025,92,0,92,0
+Santa Cruz,2019,92,0,92,0
+Santa Cruz,2020,92,0,92,0
+Santa Cruz,2021,92,0,92,0
+Santa Cruz,2022,92,0,92,0
+Santa Cruz,2023,92,0,92,0
+Santa Cruz,2024,92,0,92,0
+Santa Cruz,2025,92,0,92,0
