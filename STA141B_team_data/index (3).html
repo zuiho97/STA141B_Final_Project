@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Coastal vs. Inland: California Summer Temperatures</title><link rel="stylesheet" href="style.css"></head><body><main>
+<header><h1>Coastal vs. Inland:<br>California Summer Temperatures (2019–2025)</h1><p class="authors">Xuanyuan Hu · Donna Xu · Yujie Zhou</p><p class="course">UC Davis · STA 141B Final Project · Fall 2026</p></header>
+<h2>A quick look at this project</h2>
+<p>California has a variety of climates, and summer temperatures vary significantly across different locations. Coastal cities usually experience cooler temperatures partly due to the influence of the Pacific Ocean, whereas inland cities tend to have warmer summers. These differences may affect people&#x27;s daily activities, energy consumption, and comfort during the summer months. By examining these differences, we can better understand the climates of different cities in California.</p>
+<p>In this project, we compare the summer temperatures of three inland cities (Davis, Sacramento, and Fresno) and three coastal cities (San Francisco, Santa Cruz, and Santa Barbara). We use historical weather data from 2019 to 2025, focusing on the summer months of June, July, and August.</p>
+<p>How much warmer are inland cities? Does the temperature gap persist over time? How does temperature variability differ between the two regions? How often do cities experience very hot days? Our project explores these questions using historical weather data.</p>
+<h2>Methods &amp; Techniques</h2>
+<p>We collected historical weather data from the Open-Meteo Historical Weather API using the ERA5 reanalysis model. Our dataset contains 3,864 valid city-day observations, with 92 summer days in each of the 42 city-year combinations.</p>
+<p>The API data were saved in JSON format and then converted into a pandas DataFrame. The data were checked for missing values and duplicate city-date records, and the daily data were exported to a CSV file. The daily data were also stored in a SQLite database in a table named daily_weather. </p>
+<p>After collecting and cleaning the weather data, we used SQL and pandas to calculate summary statistics and compare summer temperature patterns between coastal and inland cities. We defined a very hot day as a day with a maximum temperature of at least 32°C and calculated the diurnal temperature range by subtracting the daily minimum temperature from the daily maximum temperature.</p>
+<table><tr><th>Step</th><th>Methods &amp; Techniques</th></tr>
+<tr><td>Data Collection</td><td>Open-Meteo API, Requests, JSON</td></tr>
+<tr><td>Data Cleaning</td><td>pandas, Missing Value and Duplicate Checks</td></tr>
+<tr><td>Data Storage</td><td>CSV, SQLite</td></tr>
+<tr><td>Data Aggregation</td><td>SQL Queries, pandas GroupBy</td></tr>
+<tr><td>Temperature Comparison</td><td>Descriptive Statistics, Bar Charts</td></tr>
+<tr><td>Temporal Analysis</td><td>Annual Aggregation, Line Charts</td></tr>
+<tr><td>Temperature Variability</td><td>Boxplots, Diurnal Temperature Range</td></tr>
+<tr><td>Hot Day Analysis</td><td>Threshold Filtering, Heatmap, Bar Charts</td></tr>
+<tr><td>Interactive Visualization</td><td>Folium, GeoJSON</td></tr>
+</table>
+<h2>Interesting Findings</h2>
+<h3>1. How much warmer are inland cities?</h3>
+<figure><img src="figures/figure1.png" alt="Figure 1. Average Summer Maximum Temperature by City (2019–2025)" loading="lazy"><figcaption>Figure 1. Average Summer Maximum Temperature by City (2019–2025)</figcaption></figure>
+<p>Figure 1 shows the average daily maximum summer temperature of the six cities from 2019 to 2025. Fresno had the highest temperature, followed by Davis at approximately 34°C. Among the coastal cities, Santa Barbara had the highest average temperature, while Santa Cruz had the lowest, at approximately 17°C.</p>
+<p>In general, inland cities had higher average maximum temperatures than coastal cities, with an average difference of 12.15°C between the two groups. This suggests that summer temperatures may be associated with distance from the sea.</p>
+<h3>2. Does the temperature gap persist over time?</h3>
+<figure><img src="figures/figure2.png" alt="Figure 2. Summer Temperatures over Time by Region" loading="lazy"><figcaption>Figure 2. Summer Temperatures over Time by Region</figcaption></figure>
+<p>Figure 2 shows how the average daily maximum summer temperatures changed from 2019 to 2025. Inland cities reached their highest annual summer average in 2022 at 36.18°C, while coastal cities reached their highest in 2024 at 23.41°C. Coastal cities had smaller fluctuations in annual average temperatures. Despite some annual fluctuations, the temperature difference between the two groups remained substantial throughout the study period.</p>
+<h3>Interactive temperature map</h3>
+<p>Use the time slider or play button to explore daily temperature differences across the six cities from 2019 to 2025. Click a city marker to view its temperatures.</p>
+<iframe src="temperature_map.html" title="Interactive summer temperature map" loading="lazy"></iframe>
+<p><a href="temperature_map.html" target="_blank" rel="noopener">Open the map in a separate page</a></p>
+<h3>3. How does temperature variability differ between the two regions?</h3>
+<figure><img src="figures/figure3.png" alt="Figure 3. Distribution of Summer Daily Maximum Temperatures" loading="lazy"><figcaption>Figure 3. Distribution of Summer Daily Maximum Temperatures</figcaption></figure>
+<p>Figure 3 shows the distribution of daily maximum summer temperatures for inland and coastal cities. The median daily maximum temperature was approximately 23°C for coastal cities and 35°C for inland cities. Coastal cities had a greater interquartile range, indicating greater variability in daily maximum temperatures across the pooled observations.</p>
+<figure><img src="figures/figure4.png" alt="Figure 4. Diurnal Temperature Range by Region" loading="lazy"><figcaption>Figure 4. Diurnal Temperature Range by Region</figcaption></figure>
+<p>Figure 4 further examines temperature differences within individual days. We used a boxplot that compares the distribution of diurnal temperature ranges for coastal and inland cities. The diurnal temperature range is calculated by subtracting the daily minimum temperature from the daily maximum temperature. The average temperature range was 7.26°C for coastal cities and 16.69°C for inland cities, with a difference of 9.43°C between the two groups. These results show that inland cities experienced higher summer maximum temperatures and larger differences between daily maximum and minimum temperatures. This difference may be partly explained by the moderating influence of the Pacific Ocean.</p>
+<h3>4. How often do cities experience very hot days?</h3>
+<figure><img src="figures/figure5.png" alt="Figure 5. Frequency of Very Hot Days by City (2019–2025)" loading="lazy"><figcaption>Figure 5. Frequency of Very Hot Days by City (2019–2025)</figcaption></figure>
+<p>Given the higher summer temperatures observed in inland cities, we further examined how frequently each city experienced very hot days. Using 32°C as our threshold, Fresno had almost 84 very hot days per summer. In contrast, Santa Barbara experienced an average of six very hot days, while Santa Cruz experienced none. Inland cities averaged 71 very hot days per city per summer, compared with approximately 2.7 days for coastal cities. Fresno stood out as the hottest city among the six selected cities.</p>
+<figure><img src="figures/figure6.png" alt="Figure 6. Number of Very Hot Days by City and Year (Heatmap)" loading="lazy"><figcaption>Figure 6. Number of Very Hot Days by City and Year (Heatmap)</figcaption></figure>
+<p>To examine how the frequency of very hot days changed across individual years, we created a heatmap in which darker colors indicate more very hot days. Fresno consistently experienced the most very hot days among the six cities. In 2023, all three inland cities experienced relatively fewer very hot days than in the surrounding years.</p>
+<p>In contrast, the number of very hot days for coastal cities remained low throughout the seven-year period. Santa Cruz recorded none, while the highest annual number among coastal cities was 13, recorded in Santa Barbara in 2020. Although the number of very hot days varied from year to year, the difference between the two groups remained substantial.</p>
+<h2>Summary</h2>
+<p>Our results show that inland cities had consistently higher summer temperatures than coastal cities throughout the seven-year period, despite some annual fluctuations. Inland cities also experienced larger diurnal temperature ranges, with an average difference of 9.43°C between the two groups. Furthermore, very hot days were much more common in inland cities, with Fresno standing out as the hottest city among the six selected cities. The moderating influence of the Pacific Ocean may partly explain these differences.</p>
+<p>Further research could extend our analysis to more cities over a longer period and consider additional geographical factors, such as elevation and latitude.</p>
+<h2>References</h2>
+<div class="references"><p>Open-Meteo Historical Weather API: <a href="https://open-meteo.com/en/docs/historical-weather-api">Historical Weather API</a></p>
+<p>Zippenfenig, P. (2023). Open-Meteo.com Weather API [Computer software]. Zenodo. <a href="https://doi.org/10.5281/ZENODO.7970649">https://doi.org/10.5281/ZENODO.7970649</a></p>
+<p>Hersbach, H., et al. (2023). ERA5 hourly data on single levels from 1940 to present [Data set]. ECMWF. <a href="https://doi.org/10.24381/cds.adbb2d47">https://doi.org/10.24381/cds.adbb2d47</a></p></div>
+<footer>Xuanyuan Hu · Donna Xu · Yujie Zhou<br>STA 141B · University of California, Davis · 2026</footer>
+</main></body></html>
