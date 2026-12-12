@@ -4,7 +4,7 @@ from folium.plugins import TimestampedGeoJson
 from branca.colormap import LinearColormap
 from pathlib import Path
 
-# Read the cleaned weather data (from the project folder or data/).
+# Read the cleaned weather data.
 folder = Path(__file__).resolve().parent
 csv_file = folder / 'data' / 'daily_summer_2019_2025.csv'
 if not csv_file.exists():
@@ -13,7 +13,7 @@ df = pd.read_csv(csv_file, parse_dates=['date'])
 df = df[df['date'].dt.month.isin([6, 7, 8]) &
         df['date'].dt.year.between(2019, 2025)].copy()
 
-# City coordinates: latitude, longitude.
+# City coordinates
 cities = {
     'Davis': [38.5449, -121.7405],
     'Sacramento': [38.5816, -121.4944],
@@ -23,12 +23,12 @@ cities = {
     'Santa Barbara': [34.4208, -119.6982]
 }
 
-# Use the same temperature color scale for every date.
+# Temperature color
 colors = LinearColormap(['#2166ac', '#67a9cf', '#fee08b', '#f46d43', '#b2182b'],
                         vmin=10, vmax=45,
                         caption='Daily maximum temperature (°C)')
 
-# Convert each city-day observation to a timestamped GeoJSON point.
+# Convert data to a timestamped GeoJSON
 features = []
 for row in df.itertuples(index=False):
     lat, lon = cities[row.city]
