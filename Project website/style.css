@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #242424; color: #f0f0f0; font: 17px/1.65 Arial, Helvetica, sans-serif; }
+main { max-width: 960px; margin: auto; padding: 55px 30px 60px; }
+h1 { font-size: clamp(30px, 4.7vw, 46px); font-weight: 500; line-height: 1.2; color: #f2ce78; margin: 0 0 16px; }
+h2 { color: #f2ce78; font-size: 27px; font-weight: 500; margin: 48px 0 16px; }
+h3 { color: #77c2eb; font-size: 22px; font-weight: 500; margin: 36px 0 14px; line-height: 1.35; }
+p { margin: 0 0 16px; }
+a { color: #8acaf0; overflow-wrap: anywhere; }
+header { border-bottom: 1px solid #555; padding-bottom: 24px; }
+.authors { color: #dedede; margin-bottom: 4px; }
+.course { color: #bcbcbc; font-size: 15px; }
+figure { margin: 22px auto; max-width: 760px; text-align: center; }
+figure img { display: block; width: 100%; height: auto; margin: auto; }
+figcaption { color: #ccc; font-size: 14px; margin-top: 8px; }
+table { border-collapse: collapse; width: 100%; margin: 22px 0; font-size: 16px; }
+th,td { border-bottom: 1px solid #555; padding: 11px 12px; text-align: left; vertical-align: top; }
+th { background: #3b3b3b; color: #f2ce78; }
+td:first-child { width: 35%; }
+iframe { display: block; width: 100%; height: 570px; border: 1px solid #666; background: #fff; margin: 18px 0 10px; }
+footer { border-top: 1px solid #555; margin-top: 40px; padding-top: 20px; color: #ccc; font-size: 15px; }
+.references { font-size: 15px; }
+@media (max-width: 600px) { main { padding: 30px 18px; } body { font-size: 16px; } h2 {font-size: 24px;} h3 {font-size: 20px;} iframe {height: 470px;} th,td {padding: 8px;} }
